@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.27.3
+
+- **Published again.** 0.27.0 to 0.27.2 didn't reach the add-on store (their build stalled): this version brings them all (the home's location from the app, thermostats going to their away temperature when everyone leaves after a change by hand, the sturdier Frigate search). The add-on is now built faster.
+
+## 0.27.2
+
+- **Finding Frigate, sturdier.** Only Frigate add-ons are tried (not every add-on), the address where Frigate answered last time is tried first, and a busy Frigate gets up to 8 seconds to answer instead of 2.5.
+
+## 0.27.1
+
+- **Away means away, even after a change by hand.** A thermostat whose temperature was set by hand (on the device, in Home Assistant) held it until the schedule's next change, even when everyone left. Now when everyone leaves, it goes to the away temperature of the preset it was on (and back to the home one when someone returns). A preset chosen in the keep app stays chosen, and follows home and away too.
+
+## 0.27.0
+
+- **The home's location from the keep app.** The account's owner can move the home (when the system moves to another address) and choose the radius around it that counts as home: the box writes it to Home Assistant's own location and home zone, which its automations and keep's geofence both use. A Home Assistant that doesn't take the radius keeps its own.
+- **The Frigate address option** says which port is meant (Frigate's API, 5000).
+
 ## 0.26.0
 
 - **Reminders.** The keep app's people can make reminders ("take the medicine") at a time, every day, on days of the week or on dates of the month (a date a month doesn't have: its last day), for the people they choose. The box runs them and keeps each day: it sends the reminder at its time, again every few minutes until someone answers (done, later, not today), and marks a day without an answer as missed at midnight. 90 days are kept per reminder, on the box only.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.27.4
+
+- **Marketplace updates from keep.** Home Assistant asks each user once to accept the Marketplace (HACS) warning; keep's box is its own user, so updates of Marketplace integrations from keep were refused. keep's staff can now accept it for the box (on purpose, recorded in keep's activity log), then update.
+
 ## 0.27.3
 
 - **Published again.** 0.27.0 to 0.27.2 didn't reach the add-on store (their build stalled): this version brings them all (the home's location from the app, thermostats going to their away temperature when everyone leaves after a change by hand, the sturdier Frigate search). The add-on is now built faster.

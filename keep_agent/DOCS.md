@@ -94,7 +94,7 @@ actions:
 The agent keeps its link to keep alive by itself: it and keep's gateway check on each other every 20–25 seconds, so a connection a router has silently forgotten is replaced within a minute. When reconnecting keeps failing, it also tries IPv4 only and public DNS servers (1.1.1.1, 8.8.8.8, 9.9.9.9), in case the home's IPv6 or DNS stopped working.
 
 - **Journal.** The agent keeps its log lines (up to about 2 MB) and its outages (when it lost keep, why, how it came back, and its own network checks while offline) in its data folder. Keep staff can read them in keep's admin to find out why a box went offline. They are the same lines as this add-on's Log tab: no device states, pictures or passwords.
-- **Watchdog.** The agent turns on Home Assistant's watchdog for itself, so the Supervisor restarts it if it ever stops answering. As a last resort, if keep can be reached but the link stays down for 45 minutes, the agent restarts itself (at most every 6 hours).
+- **Watchdog.** The agent turns on Home Assistant's watchdog for itself, so the Supervisor restarts it if it ever stops answering. As a last resort, if keep can be reached but the link stays down for 5 minutes, the agent restarts itself (at most once an hour).
 
 ## Options
 

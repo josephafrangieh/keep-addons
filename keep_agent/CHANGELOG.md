@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.29.1
+
+- **Restarts itself sooner when stuck.** When keep can be reached but the link stays down for 5 minutes (was 45), the agent restarts itself, at most once an hour (was every 6 hours). Network checks while offline run every 10 minutes (was 30).
+
 ## 0.29.0
 
 - **The box's hardware in keep's admin.** Keep staff see the server's CPU (model, cores, current use, load and temperature when the machine reports it), its memory (total and available) and its storage (total, used and free), read live from the box (a home → Box).

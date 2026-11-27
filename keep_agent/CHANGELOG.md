@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.29.0
+
+- **The box's hardware in keep's admin.** Keep staff see the server's CPU (model, cores, current use, load and temperature when the machine reports it), its memory (total and available) and its storage (total, used and free), read live from the box (a home → Box).
+
 ## 0.28.0
 
 - **Stays connected through routers that drop quiet connections.** The box now checks on keep too (pings every 20 s and TCP keep-alives, besides the gateway's own), so a connection a router silently forgot is replaced within a minute. When reconnecting keeps failing, the box alternates with IPv4 only, and switches to public DNS when the home's DNS stops answering. A check every 30 s makes sure a reconnect is always planned.

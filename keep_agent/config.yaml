@@ -1,5 +1,5 @@
 name: keep agent
-version: "0.27.4"
+version: "0.28.0"
 slug: keep_agent
 description: Connects this Home Assistant to keep. It only dials out, so nothing is opened to the internet.
 url: https://github.com/josephafrangieh/keep-addons
@@ -17,6 +17,8 @@ hassio_api: true
 hassio_role: manager
 ingress: true
 ingress_port: 8099
+# The Supervisor restarts the agent if it stops answering (the agent turns its watchdog on).
+watchdog: http://[HOST]:[PORT:8099]/health
 # Local access for the keep app and wall panels on the home Wi-Fi (signed requests only; see DOCS.md).
 ports:
   8125/tcp: 8125

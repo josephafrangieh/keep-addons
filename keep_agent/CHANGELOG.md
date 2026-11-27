@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.28.0
+
+- **Stays connected through routers that drop quiet connections.** The box now checks on keep too (pings every 20 s and TCP keep-alives, besides the gateway's own), so a connection a router silently forgot is replaced within a minute. When reconnecting keeps failing, the box alternates with IPv4 only, and switches to public DNS when the home's DNS stops answering. A check every 30 s makes sure a reconnect is always planned.
+- **Journal for Keep staff.** The agent keeps its log and its outages (why the link was lost, how long, how it came back) on the box, across restarts, with network checks it runs while offline (the home's DNS, keep over IPv4 and IPv6, the internet). Keep staff read them in keep's admin (a home → Connection).
+- **Watchdog.** The agent turns on the Supervisor's watchdog for itself (a `/health` check), and restarts itself as a last resort when keep can be reached but its link stays down for 45 minutes (at most every 6 hours). A crash or a frozen agent is written to the journal.
+
 ## 0.27.4
 
 - **Marketplace updates from keep.** Home Assistant asks each user once to accept the Marketplace (HACS) warning; keep's box is its own user, so updates of Marketplace integrations from keep were refused. keep's staff can now accept it for the box (on purpose, recorded in keep's activity log), then update.

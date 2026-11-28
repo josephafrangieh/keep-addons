@@ -40,6 +40,7 @@ During the session:
 - Home Assistant's screen reaches the staff member through the box's own connection to keep.
 - **Cameras stay private** unless you allowed them: camera pictures, live video, recordings and camera add-ons (Frigate, go2rtc…) are refused by the box.
 - Some things are never possible: downloading or restoring backups, making users or access tokens, and shell add-ons (Terminal & SSH, Studio Code Server…).
+- **Installing or removing apps and integrations** (and Marketplace downloads) is only possible for Keep staff whose role at keep allows it; the box refuses it for the others. Reconfiguring what's already there stays possible.
 - The keep app and your wall panels show that keep is working in your Home Assistant, until when.
 - You can give more time or end it at any moment from the app. When its time is up, the box ends it by itself, even without internet.
 

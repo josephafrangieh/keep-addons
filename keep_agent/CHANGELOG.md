@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.30.0
+
+- **Installing apps and integrations in a support session follows the staff member's role.** keep tells the box whether the staff member in a session may install (keep's "Install apps and integrations" permission). Without it, the box refuses installing or removing apps (add-ons) and their repositories, adding or removing integrations, and Marketplace downloads; reconfiguring an integration stays possible. Shell, VPN and tunnel add-ons stay closed for everyone.
+
 ## 0.29.1
 
 - **Restarts itself sooner when stuck.** When keep can be reached but the link stays down for 5 minutes (was 45), the agent restarts itself, at most once an hour (was every 6 hours). Network checks while offline run every 10 minutes (was 30).

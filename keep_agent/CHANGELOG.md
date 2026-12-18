@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.31.0
+
+- **Cameras that can move, from the keep app.** A Frigate camera with pan, tilt or zoom (its `onvif:` settings in Frigate) can be moved from its live view in the keep app, and sent to its saved positions. It moves while the button is held; the box stops it by itself if the phone loses its connection, and after 20 seconds at the latest. Only people who may control the camera can move it, and it's in the activity log.
+
 ## 0.30.1
 
 - **Thermostats without a weekly schedule go to their away temperature every time everyone leaves.** Until now they only followed home and away after Comfort, Eco or another preset had been pressed in the keep app, and forgot it when their presets were edited or the thermostat was off for a while. Now everyone leaving always applies the away temperature of the preset last used (Comfort if none was), and coming back applies its home temperature. A temperature set from afar while everyone is out stays.

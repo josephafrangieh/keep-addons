@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.30.1
+
+- **Thermostats without a weekly schedule go to their away temperature every time everyone leaves.** Until now they only followed home and away after Comfort, Eco or another preset had been pressed in the keep app, and forgot it when their presets were edited or the thermostat was off for a while. Now everyone leaving always applies the away temperature of the preset last used (Comfort if none was), and coming back applies its home temperature. A temperature set from afar while everyone is out stays.
+- **A change by hand just before leaving gives way too.** Changing the temperature less than a minute before everyone left kept it for the whole absence.
+- **Edited presets apply at once.** Without a schedule, changing the temperature of the preset in use now changes the thermostat's.
+
 ## 0.30.0
 
 - **Installing apps and integrations in a support session follows the staff member's role.** keep tells the box whether the staff member in a session may install (keep's "Install apps and integrations" permission). Without it, the box refuses installing or removing apps (add-ons) and their repositories, adding or removing integrations, and Marketplace downloads; reconfiguring an integration stays possible. Shell, VPN and tunnel add-ons stay closed for everyone.

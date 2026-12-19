@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.32.0
+
+- **The home's devices, in the keep app.** The home's owner sees every device shared with keep (its room, brand and model) with each thing it can do and report. Only shared entities are listed; a device with none stays unknown to keep.
+- **Unpairing a Zigbee device from keep.** The owner can have a Zigbee device (Zigbee2MQTT or ZHA) leave the network, after seeing which automations and scenes use it. A device that doesn't answer stays paired unless the owner chooses to have it forgotten. The Zigbee stick itself, groups, and everything that isn't Zigbee can't be removed this way.
+
 ## 0.31.0
 
 - **Cameras that can move, from the keep app.** A Frigate camera with pan, tilt or zoom (its `onvif:` settings in Frigate) can be moved from its live view in the keep app, and sent to its saved positions. It moves while the button is held; the box stops it by itself if the phone loses its connection, and after 20 seconds at the latest. Only people who may control the camera can move it, and it's in the activity log.

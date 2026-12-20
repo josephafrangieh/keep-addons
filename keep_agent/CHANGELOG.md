@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.33.0
+
+- **Adding cameras from the keep app.** With Frigate 0.18 or later, the home's owner can add a camera step by step: the box finds cameras on the home network, tries the chosen one over ONVIF or at its maker's usual RTSP addresses, tests each stream and shows a picture. The camera then goes into Frigate (through go2rtc, recording the main stream and detecting on the lighter one), Home Assistant's Frigate integration is reloaded, and the camera is shared with keep. A camera that can move is set up for it too.
+- **The camera's password never travels readable.** The app encrypts it for this box only (a new key in `/data/seal.json`); keep's servers only carry it. Nothing sent back contains it.
+- **Camera settings from the app.** What a camera detects (people, cars, animals), how it records (what it detects, whenever something moves, all the time, or not at all) and for how many days, and its motion sensitivity, each changed through Frigate's own settings, which Frigate checks before applying. A camera can also be removed, with its recordings.
+
 ## 0.32.0
 
 - **The home's devices, in the keep app.** The home's owner sees every device shared with keep (its room, brand and model) with each thing it can do and report. Only shared entities are listed; a device with none stays unknown to keep.

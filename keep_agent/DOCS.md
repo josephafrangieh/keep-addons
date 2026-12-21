@@ -27,7 +27,7 @@ With Frigate 0.18 or later on this box, the home's owner (when keep allows it) c
 - The box looks for cameras on the home network (a short scan for RTSP, port 554), then tries the chosen one with its username and password: over ONVIF when the camera has it, else at its maker's usual RTSP addresses. Each stream is tested, and a picture is taken to check it's the right camera.
 - The camera's password is encrypted on the phone for this box only (an X25519 key kept in `/data/seal.json`); keep passes it on without being able to read it. It ends up only in Frigate's settings on this box.
 - The camera goes into Frigate through its go2rtc (recording the main stream, detecting on the lighter one), and Home Assistant's Frigate integration is reloaded so it appears.
-- What it detects, how it records and for how long, and how sensitive it is to motion can then be changed from the app. Removing a camera from the app also deletes its recordings.
+- What it detects, how it records, how long footage of any motion and clips of what it detected are each kept, and how sensitive it is to motion can then be changed from the app. Removing a camera from the app also deletes its recordings.
 - Frigate checks every change and undoes one that doesn't load.
 
 ## What the agent can and can't do

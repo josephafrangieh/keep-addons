@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.34.0
+
+- **Two durations for a camera's recordings.** How long footage of any motion (or of everything, when recording all the time) is kept, and how long clips of what the camera detected (people, cars, animals) are kept, are now set separately from the keep app. A camera set up by hand shows both as Frigate has them.
+
 ## 0.33.0
 
 - **Adding cameras from the keep app.** With Frigate 0.18 or later, the home's owner can add a camera step by step: the box finds cameras on the home network, tries the chosen one over ONVIF or at its maker's usual RTSP addresses, tests each stream and shows a picture. The camera then goes into Frigate (through go2rtc, recording the main stream and detecting on the lighter one), Home Assistant's Frigate integration is reloaded, and the camera is shared with keep. A camera that can move is set up for it too.

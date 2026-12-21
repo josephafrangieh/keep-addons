@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.0
+
+- **Richer automations from the keep app.** A door, window, motion or leak sensor, or a temperature, can start one. "Only if" holds several conditions joined by and / or (dark outside, someone home or nobody home, a device's state, a temperature, between two times). Steps run in order and can wait a few minutes, wait until windows are closed again, or send a notification (channel "my_automations").
+- **Try it now.** The owner can run one of their automations from the app at once, without its conditions.
+- Climate devices can be turned on and off, and water valves closed, by an automation. Nothing can still unlock, disarm or open a garage.
+
 ## 0.34.0
 
 - **Two durations for a camera's recordings.** How long footage of any motion (or of everything, when recording all the time) is kept, and how long clips of what the camera detected (people, cars, animals) are kept, are now set separately from the keep app. A camera set up by hand shows both as Frigate has them.

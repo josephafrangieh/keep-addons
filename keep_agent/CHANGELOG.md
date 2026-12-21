@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.37.1
+
+- **Burner automations act at once.** An automation that follows thermostats now also checks when it is made or changed (and whenever automations are reloaded): a burner left on while every room is already warm is turned off without waiting for the rooms to change.
+
 ## 0.37.0
 
 - **Automations that follow thermostats.** An automation from the keep app can start when one of the chosen thermostats needs heat (heating or on auto, and the room 0.3° or more below its set temperature), or when none of them does any more (every room at its set temperature or above, or switched off). Any thermostat works: radiator valves, Versatile Thermostat, a heater, a boiler's own thermostat. A burner or boiler switch can follow them; it is also checked again when Home Assistant starts.

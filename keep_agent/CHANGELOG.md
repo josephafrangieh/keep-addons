@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.36.0
+
+- **Adding devices from the keep app.** The home's owner can open the Zigbee network (Zigbee2MQTT or ZHA) for a few minutes from the app. With Zigbee2MQTT, the app shows a device as soon as it joins and is recognised. Whatever Home Assistant then gets is shared with keep at once, so its owner can name it, put it in a room and try it.
+- **Matter devices.** A Matter device already on the home network (shared from Apple Home, Google Home or its maker's app, or set up with that app) is added with its pairing code through Home Assistant's Matter integration. Matter devices can also be removed from the app.
+- **Naming a device** from the app renames it in Home Assistant (its entities follow).
+
 ## 0.35.0
 
 - **Richer automations from the keep app.** A door, window, motion or leak sensor, or a temperature, can start one. "Only if" holds several conditions joined by and / or (dark outside, someone home or nobody home, a device's state, a temperature, between two times). Steps run in order and can wait a few minutes, wait until windows are closed again, or send a notification (channel "my_automations").

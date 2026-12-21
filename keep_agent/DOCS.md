@@ -32,7 +32,7 @@ With Frigate 0.18 or later on this box, the home's owner (when keep allows it) c
 
 ## What the agent can and can't do
 
-keep can read states and history, control devices, manage lock codes and NFC cards, and read automations.
+keep can read states and history, control devices, manage lock codes and NFC cards, read automations, and, when the owner adds a device from the keep app, open the Zigbee network (or add a Matter device with its code) and share the new device with keep.
 The agent refuses services that could damage the box whatever the cloud asks: Supervisor and backups, updates, restarts, history purges, shell and script commands, raw MQTT, and Z-Wave/Zigbee network management.
 The add-on has the Supervisor's **manager** permission only so it can ask the Supervisor to look for updates (keep's "Check for updates"); it uses it for that and for backups, nothing else.
 The one exception, while **Let keep install updates** is on: Keep staff may install an update Home Assistant itself offers (Core, OS, add-ons, integrations, firmware), after a backup where it can make one. Never a chosen version, never anything else.

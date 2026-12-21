@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.37.0
+
+- **Automations that follow thermostats.** An automation from the keep app can start when one of the chosen thermostats needs heat (heating or on auto, and the room 0.3° or more below its set temperature), or when none of them does any more (every room at its set temperature or above, or switched off). Any thermostat works: radiator valves, Versatile Thermostat, a heater, a boiler's own thermostat. A burner or boiler switch can follow them; it is also checked again when Home Assistant starts.
+
 ## 0.36.0
 
 - **Adding devices from the keep app.** The home's owner can open the Zigbee network (Zigbee2MQTT or ZHA) for a few minutes from the app. With Zigbee2MQTT, the app shows a device as soon as it joins and is recognised. Whatever Home Assistant then gets is shared with keep at once, so its owner can name it, put it in a room and try it.

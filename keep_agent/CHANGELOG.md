@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.38.0
+
+- **Devices paired again keep their place.** A device removed and paired again (or renamed in Zigbee2MQTT) often comes back with new entity ids. The box now remembers Home Assistant's unique id of each entity: when one comes back under a new id, it shares the new id as the old one was and tells keep, which carries the device's settings, dashboard cards and the owner's automations over to it.
+
 ## 0.37.1
 
 - **Burner automations act at once.** An automation that follows thermostats now also checks when it is made or changed (and whenever automations are reloaded): a burner left on while every room is already warm is turned off without waiting for the rooms to change.

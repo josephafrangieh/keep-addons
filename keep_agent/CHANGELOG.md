@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.0
+
+- **Burner automations go by what the thermostats say they are doing.** An automation that follows thermostats now starts when one of them reports that it is heating, and stops when none does (idle or off), instead of comparing temperatures: a thermostat can still be heating when its room is at the set temperature, and the burner was turned off too early. Only a thermostat that doesn't report what it is doing is still judged by its temperatures.
+- Burner automations already in the home are brought up to date by themselves when the box starts.
+
 ## 0.38.0
 
 - **Devices paired again keep their place.** A device removed and paired again (or renamed in Zigbee2MQTT) often comes back with new entity ids. The box now remembers Home Assistant's unique id of each entity: when one comes back under a new id, it shares the new id as the old one was and tells keep, which carries the device's settings, dashboard cards and the owner's automations over to it.
